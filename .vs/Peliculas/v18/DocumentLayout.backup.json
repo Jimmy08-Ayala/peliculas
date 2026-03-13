@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jimmy\\Desktop\\Practica 3\\Peliculas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD3B929-BF6C-43B4-B095-ECD2C4D0E1CF}|Peliculas\\Peliculas.csproj|c:\\users\\jimmy\\desktop\\practica 3\\peliculas\\peliculas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAD3B929-BF6C-43B4-B095-ECD2C4D0E1CF}|Peliculas\\Peliculas.csproj|solutionrelative:peliculas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD3B929-BF6C-43B4-B095-ECD2C4D0E1CF}|Peliculas\\Peliculas.csproj|C:\\Users\\jimmy\\Desktop\\Practica 3\\Peliculas\\peliculas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAD3B929-BF6C-43B4-B095-ECD2C4D0E1CF}|Peliculas\\Peliculas.csproj|solutionrelative:peliculas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\jimmy\\Desktop\\Practica 3\\Peliculas\\Peliculas\\Form1.cs",
+              "RelativeDocumentMoniker": "Peliculas\\Form1.cs",
+              "ToolTip": "C:\\Users\\jimmy\\Desktop\\Practica 3\\Peliculas\\Peliculas\\Form1.cs",
+              "RelativeToolTip": "Peliculas\\Form1.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:23:49.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\jimmy\\Desktop\\Practica 3\\Peliculas\\Peliculas\\Form1.cs",
+              "RelativeDocumentMoniker": "Peliculas\\Form1.cs",
+              "ToolTip": "C:\\Users\\jimmy\\Desktop\\Practica 3\\Peliculas\\Peliculas\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Peliculas\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:21:55.656Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+C:\Users\jimmy\Desktop\3° Arcides\Pract 3\Peliculas\Peliculas\bin\Debug\Peliculas.exe.config
+C:\Users\jimmy\Desktop\3° Arcides\Pract 3\Peliculas\Peliculas\bin\Debug\Peliculas.exe
+C:\Users\jimmy\Desktop\3° Arcides\Pract 3\Peliculas\Peliculas\bin\Debug\Peliculas.pdb
+C:\Users\jimmy\Desktop\3° Arcides\Pract 3\Peliculas\Peliculas\obj\Debug\Peliculas.csproj.AssemblyReference.cache
+C:\Users\jimmy\Desktop\3° Arcides\Pract 3\Peliculas\Peliculas\obj\Debug\Peliculas.Form1.resources
+C:\Users\jimmy\Desktop\3° Arcides\Pract 3\Peliculas\Peliculas\obj\Debug\Peliculas.Properties.Resources.resources
+C:\Users\jimmy\Desktop\3° Arcides\Pract 3\Peliculas\Peliculas\obj\Debug\Peliculas.csproj.GenerateResource.cache
+C:\Users\jimmy\Desktop\3° Arcides\Pract 3\Peliculas\Peliculas\obj\Debug\Peliculas.csproj.CoreCompileInputs.cache
+C:\Users\jimmy\Desktop\3° Arcides\Pract 3\Peliculas\Peliculas\obj\Debug\Peliculas.exe
+C:\Users\jimmy\Desktop\3° Arcides\Pract 3\Peliculas\Peliculas\obj\Debug\Peliculas.pdb
+C:\Users\jimmy\Desktop\Practica 3\Peliculas\Peliculas\bin\Debug\Peliculas.exe.config
+C:\Users\jimmy\Desktop\Practica 3\Peliculas\Peliculas\bin\Debug\Peliculas.exe
+C:\Users\jimmy\Desktop\Practica 3\Peliculas\Peliculas\bin\Debug\Peliculas.pdb
+C:\Users\jimmy\Desktop\Practica 3\Peliculas\Peliculas\obj\Debug\Peliculas.csproj.AssemblyReference.cache
+C:\Users\jimmy\Desktop\Practica 3\Peliculas\Peliculas\obj\Debug\Peliculas.Form1.resources
+C:\Users\jimmy\Desktop\Practica 3\Peliculas\Peliculas\obj\Debug\Peliculas.Properties.Resources.resources
+C:\Users\jimmy\Desktop\Practica 3\Peliculas\Peliculas\obj\Debug\Peliculas.csproj.GenerateResource.cache
+C:\Users\jimmy\Desktop\Practica 3\Peliculas\Peliculas\obj\Debug\Peliculas.csproj.CoreCompileInputs.cache
+C:\Users\jimmy\Desktop\Practica 3\Peliculas\Peliculas\obj\Debug\Peliculas.exe
+C:\Users\jimmy\Desktop\Practica 3\Peliculas\Peliculas\obj\Debug\Peliculas.pdb
